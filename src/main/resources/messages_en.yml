@@ -1,0 +1,6 @@
+# Colours: &a or &#FF6A45. Words in {} are filled in by the plugin.
+# If you delete a line, the original text is used.
+
+command:
+  no-permission: '&7You are not allowed to do that!'
+  player-offline: '&6{player}&7 is not online!'

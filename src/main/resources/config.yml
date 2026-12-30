@@ -1,0 +1,3 @@
+# auto, en oder de
+# auto nimmt Deutsch bei deutschem Minecraft, sonst Englisch
+language: auto

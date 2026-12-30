@@ -1,0 +1,6 @@
+# Farben: &a oder &#FF6A45. Wörter in {} füllt das Plugin aus.
+# Löschst du eine Zeile, wird der ursprüngliche Text benutzt.
+
+command:
+  no-permission: '&7Dazu hast du keine Rechte!'
+  player-offline: '&6{player}&7 ist nicht online!'

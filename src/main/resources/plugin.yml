@@ -1,0 +1,17 @@
+name: Template
+version: '${version}'
+
+main: net.heapdumb.template.Template
+api-version: '1.21.11'
+load: POSTWORLD
+author: Heapdumb
+description: 'Beschreibung'
+
+# commands:
+#   example:
+#     description: Shows an example
+#
+# permissions:
+#   template.commands.example:
+#     description: Allows /example
+#     default: op

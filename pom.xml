@@ -5,11 +5,11 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>net.heapdumb</groupId>
-    <artifactId>template</artifactId>
-    <version>0.1.0</version>
+    <artifactId>essentials</artifactId>
+    <version>0.0.1-alpha1</version>
     <packaging>jar</packaging>
 
-    <name>template</name>
+    <name>essentials</name>
 
     <properties>
         <java.version>21</java.version>

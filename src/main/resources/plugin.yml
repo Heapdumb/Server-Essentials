@@ -1,17 +1,36 @@
-name: Template
+name: Essentials
 version: '${version}'
 
-main: net.heapdumb.template.Template
+main: net.heapdumb.essentials.Essentials
 api-version: '1.21.11'
 load: POSTWORLD
 author: Heapdumb
-description: 'Beschreibung'
+description: 'The fundamentals every minecraft server needs!'
 
 # commands:
 #   example:
 #     description: Shows an example
 #
 # permissions:
-#   template.commands.example:
+#   essentials.commands.example:
 #     description: Allows /example
 #     default: op
+
+commands:
+  fly:
+    description: Allows the player to fly
+  food:
+    description: Gives the player full saturation
+  heal:
+    description: Heals the player
+
+permissions:
+  essentials.fly:
+    default: op
+    description: Allows /fly
+  essentials.food:
+    default: op
+    description: Allows /food
+  essentials.heal:
+    default: op
+    description: Allows /heal

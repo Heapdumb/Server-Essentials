@@ -1,4 +1,4 @@
-package net.heapdumb.template.core.text;
+package net.heapdumb.essentials.core.text;
 
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.serializer.legacy.LegacyComponentSerializer;

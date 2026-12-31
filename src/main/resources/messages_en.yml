@@ -1,6 +1,26 @@
-# Colours: &a or &#FF6A45. Words in {} are filled in by the plugin.
+# Colors: &a or &#FF6A45. The plugin fills in words in {}.
 # If you delete a line, the original text is used.
 
 command:
-  no-permission: '&7You are not allowed to do that!'
+  no-permission: '&7You do not have permission to do that!'
   player-offline: '&6{player}&7 is not online!'
+
+  fly:
+    usage: '&7Usage: &6/fly <player>'
+    fly-activated-self: '&7Your &6flight mode &7has been &aenabled.'
+    fly-deactivated-self: '&7Your &6flight mode &7has been &cdisabled.'
+    fly-activated-other: '&6Flight mode &7has been &aenabled &7for &6{player}&7.'
+    fly-deactivated-other: '&6Flight mode &7has been &cdisabled &7for &6{player}&7.'
+
+  food:
+    usage: '&7Usage: &6/food <player>'
+    food-self: '&7Your &6hunger &7has been &arefilled.'
+    food-other: '&7You &arefilled &7the &6hunger &7of &6{player}&7.'
+
+  gamemode:
+    usage: '&7Usage: &6/gamemode <mode> <player>'
+
+  heal:
+    usage: '&7Usage: &6/heal <player>'
+    food-self: '&7You have been &ahealed.'
+    food-other: '&7You &ahealed &6{player}&7.'

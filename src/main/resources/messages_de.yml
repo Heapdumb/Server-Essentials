@@ -4,3 +4,23 @@
 command:
   no-permission: '&7Dazu hast du keine Rechte!'
   player-offline: '&6{player}&7 ist nicht online!'
+
+  fly:
+    usage: '&7Benutzung: &6/fly <Spieler>'
+    fly-activated-self: '&7Dein &6Flugmodus &7wurde &aaktiviert.'
+    fly-deactivated-self: '&7Dein &6Flugmodus &7wurde &cdeaktiviert.'
+    fly-activated-other: '&7Der &6Flugmodus &7wurde für &6{player} &aaktiviert.'
+    fly-deactivated-other:  '&7Der &6Flugmodus &7wurde für &6{player} &cdeaktiviert.'
+
+  food:
+    usage: '&7Benutzung: &6/food <Spieler>'
+    food-self: '&7Dein &6Hunger &7wurde &aaufgefüllt.'
+    food-other: '&7Du hast den &6Hunger &7von &6{player} &aaufgefüllt.'
+
+  gamemode:
+    usage: '&7Benutzung: &6/gamemode <Modus> <Spieler>'
+
+  heal:
+    usage: '&7Benutzung: &6/heal <Spieler>'
+    food-self: '&7Du wurdest wurdest &ageheilt.'
+    food-other: '&7Du hast &6{player} &ageheilt'

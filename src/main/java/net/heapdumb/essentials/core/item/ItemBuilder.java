@@ -1,7 +1,7 @@
-package net.heapdumb.template.core.item;
+package net.heapdumb.essentials.core.item;
 
-import net.heapdumb.template.core.text.TextUtil;
-import net.heapdumb.template.core.util.Log;
+import net.heapdumb.essentials.core.text.TextUtil;
+import net.heapdumb.essentials.core.util.Log;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.TextDecoration;
 import org.bukkit.Material;

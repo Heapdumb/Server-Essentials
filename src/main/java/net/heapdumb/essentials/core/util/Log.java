@@ -1,4 +1,4 @@
-package net.heapdumb.template.core.util;
+package net.heapdumb.essentials.core.util;
 
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;

@@ -1,8 +1,8 @@
-package net.heapdumb.template.bootstrap.initializer;
+package net.heapdumb.essentials.bootstrap.initializer;
 
-import net.heapdumb.template.bootstrap.registry.CommandRegistry;
-import net.heapdumb.template.core.util.Log;
-import net.heapdumb.template.dependency.ServerContext;
+import net.heapdumb.essentials.bootstrap.registry.CommandRegistry;
+import net.heapdumb.essentials.core.util.Log;
+import net.heapdumb.essentials.dependency.ServerContext;
 import org.bukkit.plugin.java.JavaPlugin;
 
 public class ServerInitializer {
@@ -22,7 +22,7 @@ public class ServerInitializer {
         new CommandRegistry(javaPlugin, serverContext).register();
         registerListeners();
 
-        Log.info("[Template] The plugin has been started successfully!");
+        Log.info("[Essentials] The plugin has been started successfully!");
     }
 
     private void registerListeners() {

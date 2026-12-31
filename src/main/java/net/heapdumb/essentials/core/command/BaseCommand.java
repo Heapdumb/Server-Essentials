@@ -1,6 +1,6 @@
-package net.heapdumb.template.core.command;
+package net.heapdumb.essentials.core.command;
 
-import net.heapdumb.template.language.service.LanguageService;
+import net.heapdumb.essentials.language.service.LanguageService;
 import org.bukkit.command.Command;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.CommandSender;

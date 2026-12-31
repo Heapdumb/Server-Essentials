@@ -1,4 +1,4 @@
-package net.heapdumb.template.language.model;
+package net.heapdumb.essentials.language.model;
 
 import java.util.Locale;
 

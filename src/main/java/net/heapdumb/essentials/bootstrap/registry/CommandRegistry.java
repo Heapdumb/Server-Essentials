@@ -1,6 +1,9 @@
-package net.heapdumb.template.bootstrap.registry;
+package net.heapdumb.essentials.bootstrap.registry;
 
-import net.heapdumb.template.dependency.ServerContext;
+import net.heapdumb.essentials.dependency.ServerContext;
+import net.heapdumb.essentials.features.fly.FlyCommand;
+import net.heapdumb.essentials.features.food.FoodCommand;
+import net.heapdumb.essentials.features.heal.HealCommand;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.PluginCommand;
 import org.bukkit.command.TabCompleter;
@@ -17,7 +20,9 @@ public class CommandRegistry {
     }
 
     public void register() {
-        // register("example", new ExampleCommand(serverContext.getLanguageService()), new ExampleCompleter());
+        register("fly", new FlyCommand(serverContext.getLanguageService(), serverContext.getFlyService()), null);
+        register("food", new FoodCommand(serverContext.getLanguageService(), serverContext.getFoodService()), null);
+        register("heal", new HealCommand(serverContext.getLanguageService(), serverContext.getHealService()), null);
     }
 
     private void register(String name, CommandExecutor executor, TabCompleter completer) {

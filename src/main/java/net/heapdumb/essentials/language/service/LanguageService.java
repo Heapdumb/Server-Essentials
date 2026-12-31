@@ -1,8 +1,8 @@
-package net.heapdumb.template.language.service;
+package net.heapdumb.essentials.language.service;
 
-import net.heapdumb.template.core.text.Messages;
-import net.heapdumb.template.core.text.TextUtil;
-import net.heapdumb.template.language.model.Language;
+import net.heapdumb.essentials.core.text.Messages;
+import net.heapdumb.essentials.core.text.TextUtil;
+import net.heapdumb.essentials.language.model.Language;
 import org.bukkit.configuration.file.YamlConfiguration;
 import org.bukkit.entity.Player;
 import org.bukkit.plugin.java.JavaPlugin;

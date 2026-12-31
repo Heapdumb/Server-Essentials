@@ -22,5 +22,5 @@ command:
 
   heal:
     usage: '&7Benutzung: &6/heal <Spieler>'
-    food-self: '&7Du wurdest wurdest &ageheilt.'
-    food-other: '&7Du hast &6{player} &ageheilt'
+    heal-self: '&7Du wurdest wurdest &ageheilt.'
+    heal-other: '&7Du hast &6{player} &ageheilt'

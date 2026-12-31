@@ -22,5 +22,5 @@ command:
 
   heal:
     usage: '&7Usage: &6/heal <player>'
-    food-self: '&7You have been &ahealed.'
-    food-other: '&7You &ahealed &6{player}&7.'
+    heal-self: '&7You have been &ahealed.'
+    heal-other: '&7You &ahealed &6{player}&7.'

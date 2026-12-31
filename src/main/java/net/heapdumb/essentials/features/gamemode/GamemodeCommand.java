@@ -32,7 +32,7 @@ public class GamemodeCommand extends BaseCommand {
         Player target = Bukkit.getPlayerExact(args[1]);
 
         if (target == null) {
-            languageService.send(player, "command.player-offline");
+            languageService.send(player, "command.player-offline", "player", args[0]);
             return true;
         }
 

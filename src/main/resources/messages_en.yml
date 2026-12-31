@@ -22,6 +22,12 @@ command:
     change-gm-self: '&7Your gamemode changed to &6{gamemode}&7.'
     change-gm-other: '&7You changed the gamemode of &6{player} &7to &6{gamemode}&7.'
 
+    mode:
+      survival: 'Survival'
+      creative: 'Creative'
+      adventure: 'Adventure'
+      spectator: 'Spectator'
+
   heal:
     usage: '&7Usage: &6/heal <player>'
     heal-self: '&7You have been &ahealed&7.'

@@ -58,7 +58,7 @@ public class GamemodeService {
     }
 
     private String getName(Player player, GameMode gameMode) {
-        return languageService.get(player, "mode." + gameMode.name().toLowerCase(Locale.ROOT));
+        return languageService.get(player, "command.gamemode.mode." + gameMode.name().toLowerCase(Locale.ROOT));
     }
 
 }

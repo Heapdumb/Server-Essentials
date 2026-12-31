@@ -19,12 +19,12 @@ public class GamemodeService {
         GameMode mode = getgameMode(gameMode);
 
         if (mode == null) {
-            languageService.send(player, "command.gameMode.usage");
+            languageService.send(player, "command.gamemode.usage");
             return true;
         }
 
         player.setGameMode(mode);
-        languageService.send(player, "command.gameMode.change-gm-self", "gameMode", getName(player, mode));
+        languageService.send(player, "command.gamemode.change-gm-self", "gamemode", getName(player, mode));
 
         return true;
     }
@@ -36,13 +36,13 @@ public class GamemodeService {
         if (target == player) return handleGmSelf(player, gameMode);
 
         if (mode == null) {
-            languageService.send(player, "command.gameMode.usage");
+            languageService.send(player, "command.gamemode.usage");
             return true;
         }
 
         target.setGameMode(mode);
-        languageService.send(player, "command.gameMode.change-gm-other", "gameMode", getName(target, mode), "player", target.getName());
-        languageService.send(target, "command.gameMode.change-gm-self", "gameMode", gameMode);
+        languageService.send(player, "command.gamemode.change-gm-other", "gamemode", getName(target, mode), "player", target.getName());
+        languageService.send(target, "command.gamemode.change-gm-self", "gamemode", gameMode);
 
         return true;
     }
@@ -58,7 +58,7 @@ public class GamemodeService {
     }
 
     private String getName(Player player, GameMode gameMode) {
-        return languageService.get(player, "gameMode." + gameMode.name().toLowerCase(Locale.ROOT));
+        return languageService.get(player, "mode." + gameMode.name().toLowerCase(Locale.ROOT));
     }
 
 }

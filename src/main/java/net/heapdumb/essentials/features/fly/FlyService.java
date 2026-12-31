@@ -36,7 +36,7 @@ public class FlyService {
             player.setFlying(false);
             player.setAllowFlight(false);
 
-            languageService.send(player, "command.fly.fly-deactivated-other", target.getName());
+            languageService.send(player, "command.fly.fly-deactivated-other", "player", target.getName());
             languageService.send(target, "command.fly.fly-deactivated-self");
 
             return true;
@@ -45,7 +45,7 @@ public class FlyService {
         player.setAllowFlight(true);
         player.setFlying(true);
 
-        languageService.send(player, "command.fly.fly-activated-other", target.getName());
+        languageService.send(player, "command.fly.fly-activated-other", "player", target.getName());
         languageService.send(target, "command.fly.fly-activated-self");
 
         return true;

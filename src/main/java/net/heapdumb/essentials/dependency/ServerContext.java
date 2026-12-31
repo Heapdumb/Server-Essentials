@@ -2,6 +2,7 @@ package net.heapdumb.essentials.dependency;
 
 import net.heapdumb.essentials.features.fly.FlyService;
 import net.heapdumb.essentials.features.food.FoodService;
+import net.heapdumb.essentials.features.gamemode.GamemodeService;
 import net.heapdumb.essentials.features.heal.HealService;
 import net.heapdumb.essentials.language.service.LanguageService;
 import org.bukkit.entity.Player;
@@ -14,6 +15,7 @@ public class ServerContext {
     private final FlyService flyService;
     private final FoodService foodService;
     private final HealService healService;
+    private final GamemodeService gamemodeService;
 
     public ServerContext(JavaPlugin javaPlugin) {
         this.languageService = new LanguageService(javaPlugin);
@@ -21,6 +23,7 @@ public class ServerContext {
         this.flyService = new FlyService(languageService);
         this.foodService = new FoodService(languageService);
         this.healService = new HealService(languageService);
+        this.gamemodeService = new GamemodeService(languageService);
     }
 
     public LanguageService getLanguageService() {
@@ -37,5 +40,9 @@ public class ServerContext {
 
     public HealService getHealService() {
         return healService;
+    }
+
+    public GamemodeService getGamemodeService() {
+        return gamemodeService;
     }
 }

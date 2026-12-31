@@ -25,7 +25,7 @@ public class HealCommand extends BaseCommand {
         Player target = Bukkit.getPlayerExact(args[0]);
 
         if (target == null) {
-            languageService.send(player, "command.player-offline", args[0]);
+            languageService.send(player, "command.player-offline", "player", args[0]);
             return true;
         }
 

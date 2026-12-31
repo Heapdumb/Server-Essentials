@@ -3,6 +3,7 @@ package net.heapdumb.essentials.bootstrap.registry;
 import net.heapdumb.essentials.dependency.ServerContext;
 import net.heapdumb.essentials.features.fly.FlyCommand;
 import net.heapdumb.essentials.features.food.FoodCommand;
+import net.heapdumb.essentials.features.gamemode.GamemodeCommand;
 import net.heapdumb.essentials.features.heal.HealCommand;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.PluginCommand;
@@ -23,6 +24,7 @@ public class CommandRegistry {
         register("fly", new FlyCommand(serverContext.getLanguageService(), serverContext.getFlyService()), null);
         register("food", new FoodCommand(serverContext.getLanguageService(), serverContext.getFoodService()), null);
         register("heal", new HealCommand(serverContext.getLanguageService(), serverContext.getHealService()), null);
+        register("gamemode", new GamemodeCommand(serverContext.getLanguageService(), serverContext.getGamemodeService()), null);
     }
 
     private void register(String name, CommandExecutor executor, TabCompleter completer) {

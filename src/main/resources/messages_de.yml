@@ -7,20 +7,22 @@ command:
 
   fly:
     usage: '&7Benutzung: &6/fly <Spieler>'
-    fly-activated-self: '&7Dein &6Flugmodus &7wurde &aaktiviert.'
-    fly-deactivated-self: '&7Dein &6Flugmodus &7wurde &cdeaktiviert.'
-    fly-activated-other: '&7Der &6Flugmodus &7wurde für &6{player} &aaktiviert.'
-    fly-deactivated-other:  '&7Der &6Flugmodus &7wurde für &6{player} &cdeaktiviert.'
+    fly-activated-self: '&7Dein &6Flugmodus &7wurde &aaktiviert&7.'
+    fly-deactivated-self: '&7Dein &6Flugmodus &7wurde &cdeaktiviert&7.'
+    fly-activated-other: '&7Der &6Flugmodus &7wurde für &6{player} &aaktiviert&7.'
+    fly-deactivated-other:  '&7Der &6Flugmodus &7wurde für &6{player} &cdeaktiviert&7.'
 
   food:
     usage: '&7Benutzung: &6/food <Spieler>'
-    food-self: '&7Dein &6Hunger &7wurde &aaufgefüllt.'
-    food-other: '&7Du hast den &6Hunger &7von &6{player} &aaufgefüllt.'
+    food-self: '&7Dein &6Hunger &7wurde &aaufgefüllt&7.'
+    food-other: '&7Du hast den &6Hunger &7von &6{player} &aaufgefüllt&7.'
 
   gamemode:
     usage: '&7Benutzung: &6/gamemode <Modus> <Spieler>'
+    change-gm-self: '&7Dein Spielmodus wurde auf &6{gamemode} &7geändert&7.'
+    change-gm-other: '&7Du hast den Spielmodus von &6{player} &7auf &6{gamemode} &7geändert&7.'
 
   heal:
     usage: '&7Benutzung: &6/heal <Spieler>'
-    heal-self: '&7Du wurdest wurdest &ageheilt.'
-    heal-other: '&7Du hast &6{player} &ageheilt'
+    heal-self: '&7Du wurdest wurdest &ageheilt&7.'
+    heal-other: '&7Du hast &6{player} &ageheilt&7.'

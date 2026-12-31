@@ -6,7 +6,7 @@
 
     <groupId>net.heapdumb</groupId>
     <artifactId>essentials</artifactId>
-    <version>0.0.1-alpha2</version>
+    <version>0.1.0-alpha3</version>
     <packaging>jar</packaging>
 
     <name>essentials</name>

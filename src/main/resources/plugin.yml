@@ -23,6 +23,9 @@ commands:
     description: Gives the player full saturation
   heal:
     description: Heals the player
+  gamemode:
+    description: Changes the gamemode of the player
+    aliases: [gm]
 
 permissions:
   essentials.fly:
@@ -34,3 +37,6 @@ permissions:
   essentials.heal:
     default: op
     description: Allows /heal
+  essentials.gamemode:
+    default: op
+    description: Allows /gamemode

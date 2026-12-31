@@ -7,8 +7,8 @@ command:
 
   fly:
     usage: '&7Usage: &6/fly <player>'
-    fly-activated-self: '&7Your &6flight mode &7has been &aenabled.'
-    fly-deactivated-self: '&7Your &6flight mode &7has been &cdisabled.'
+    fly-activated-self: '&7Your &6flight mode &7has been &aenabled&7.'
+    fly-deactivated-self: '&7Your &6flight mode &7has been &cdisabled&7.'
     fly-activated-other: '&6Flight mode &7has been &aenabled &7for &6{player}&7.'
     fly-deactivated-other: '&6Flight mode &7has been &cdisabled &7for &6{player}&7.'
 
@@ -19,8 +19,10 @@ command:
 
   gamemode:
     usage: '&7Usage: &6/gamemode <mode> <player>'
+    change-gm-self: '&7Your gamemode changed to &6{gamemode}&7.'
+    change-gm-other: '&7You changed the gamemode of &6{player} &7to &6{gamemode}&7.'
 
   heal:
     usage: '&7Usage: &6/heal <player>'
-    heal-self: '&7You have been &ahealed.'
+    heal-self: '&7You have been &ahealed&7.'
     heal-other: '&7You &ahealed &6{player}&7.'

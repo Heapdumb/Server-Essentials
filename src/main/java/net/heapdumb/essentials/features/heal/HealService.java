@@ -24,7 +24,7 @@ public class HealService {
 
         target.setHealth(20);
 
-        languageService.send(player, "command.heal.heal-other", target.getName());
+        languageService.send(player, "command.heal.heal-other", "player", target.getName());
         languageService.send(target, "command.heal.heal-self");
 
         return true;

@@ -1,7 +1,6 @@
 package net.heapdumb.essentials.core.util;
 
 import org.bukkit.plugin.java.JavaPlugin;
-
 import java.util.logging.Logger;
 
 

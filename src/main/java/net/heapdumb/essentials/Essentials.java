@@ -15,7 +15,7 @@ public final class Essentials extends JavaPlugin {
         try {
             serverInitializer.initialize();
         } catch (RuntimeException exception) {
-            Log.error("[Essentials] The plugin failed to start: " + exception.getMessage());
+            Log.error("The plugin failed to start: " + exception.getMessage());
             getServer().getPluginManager().disablePlugin(this);
         }
     }
@@ -24,6 +24,6 @@ public final class Essentials extends JavaPlugin {
     public void onDisable() {
         if (serverInitializer != null) serverInitializer.shutdown();
 
-        Log.info("[Essentials] The plugin has been deactivated.");
+        Log.info("The plugin has been deactivated.");
     }
 }

@@ -36,3 +36,13 @@ command:
     usage: '&7Usage: &6/heal <player>'
     heal-self: '&7You have been &ahealed&7.'
     heal-other: '&7You &ahealed &6{player}&7.'
+
+  weather:
+    usage: '&7Usage: &6/weather <clear|rain|thunder>'
+    only-overworld: '&7You can only use this command in the &6Overworld&7.'
+    change-weather: '&7The weather has been changed to &6{weather}&7.'
+
+    type:
+      clear: 'Clear'
+      rain: 'Rain'
+      thunder: 'Thunder'

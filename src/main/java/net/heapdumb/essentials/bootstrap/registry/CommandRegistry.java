@@ -5,6 +5,7 @@ import net.heapdumb.essentials.features.fly.FlyCommand;
 import net.heapdumb.essentials.features.food.FoodCommand;
 import net.heapdumb.essentials.features.gamemode.GamemodeCommand;
 import net.heapdumb.essentials.features.heal.HealCommand;
+import net.heapdumb.essentials.features.weather.WeatherCommand;
 import org.bukkit.command.CommandExecutor;
 import org.bukkit.command.PluginCommand;
 import org.bukkit.command.TabCompleter;
@@ -25,6 +26,7 @@ public class CommandRegistry {
         register("food", new FoodCommand(serverContext.getLanguageService(), serverContext.getFoodService()), null);
         register("heal", new HealCommand(serverContext.getLanguageService(), serverContext.getHealService()), null);
         register("gamemode", new GamemodeCommand(serverContext.getLanguageService(), serverContext.getGamemodeService()), null);
+        register("weather", new WeatherCommand(serverContext.getLanguageService(), serverContext.getWeatherService()), null);
     }
 
     private void register(String name, CommandExecutor executor, TabCompleter completer) {

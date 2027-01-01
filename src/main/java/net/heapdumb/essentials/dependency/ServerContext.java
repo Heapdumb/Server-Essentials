@@ -4,6 +4,7 @@ import net.heapdumb.essentials.features.fly.FlyService;
 import net.heapdumb.essentials.features.food.FoodService;
 import net.heapdumb.essentials.features.gamemode.GamemodeService;
 import net.heapdumb.essentials.features.heal.HealService;
+import net.heapdumb.essentials.features.weather.WeatherService;
 import net.heapdumb.essentials.language.service.LanguageService;
 import org.bukkit.entity.Player;
 import org.bukkit.plugin.java.JavaPlugin;
@@ -16,6 +17,7 @@ public class ServerContext {
     private final FoodService foodService;
     private final HealService healService;
     private final GamemodeService gamemodeService;
+    private final WeatherService weatherService;
 
     public ServerContext(JavaPlugin javaPlugin) {
         this.languageService = new LanguageService(javaPlugin);
@@ -24,6 +26,7 @@ public class ServerContext {
         this.foodService = new FoodService(languageService);
         this.healService = new HealService(languageService);
         this.gamemodeService = new GamemodeService(languageService);
+        this.weatherService = new WeatherService(languageService);
     }
 
     public LanguageService getLanguageService() {
@@ -44,5 +47,9 @@ public class ServerContext {
 
     public GamemodeService getGamemodeService() {
         return gamemodeService;
+    }
+
+    public WeatherService getWeatherService() {
+        return weatherService;
     }
 }

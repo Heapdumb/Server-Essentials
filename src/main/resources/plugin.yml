@@ -26,6 +26,8 @@ commands:
   gamemode:
     description: Changes the gamemode of the player
     aliases: [gm]
+  weather:
+    description: Changes the weather
 
 permissions:
   essentials.fly:
@@ -40,3 +42,6 @@ permissions:
   essentials.gamemode:
     default: op
     description: Allows /gamemode
+  essentials.weather:
+    default: op
+    description: Allows /weather

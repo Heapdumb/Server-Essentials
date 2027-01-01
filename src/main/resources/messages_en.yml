@@ -1,6 +1,10 @@
 # Colors: &a or &#FF6A45. The plugin fills in words in {}.
 # If you delete a line, the original text is used.
 
+listener:
+  join: '&8[&a+&8] &6{player}'
+  quit: '&8[&c-&8]&6{player}'
+
 command:
   no-permission: '&7You do not have permission to do that!'
   player-offline: '&6{player}&7 is not online!'

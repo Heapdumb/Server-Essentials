@@ -26,6 +26,8 @@ public class FoodService {
         target.setFoodLevel(20);
         target.setSaturation(20);
 
+        if (player == target) return handleFoodSelf(player);
+
         languageService.send(player, "command.food.food-other", "player",target.getName());
         languageService.send(target, "command.food.food-self");
 

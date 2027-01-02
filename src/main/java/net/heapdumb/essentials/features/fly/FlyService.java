@@ -32,6 +32,8 @@ public class FlyService {
 
     public boolean handleFlyOther(Player player, Player target) {
 
+        if (player == target) return handleFlySelf(player);
+
         if (target.getAllowFlight()) {
             target.setFlying(false);
             target.setAllowFlight(false);

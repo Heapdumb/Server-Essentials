@@ -22,6 +22,8 @@ public class HealService {
 
     public boolean handleHealOther(Player player, Player target) {
 
+        if (player == target) return handleHealSelf(player);
+
         target.setHealth(20);
 
         languageService.send(player, "command.heal.heal-other", "player", target.getName());

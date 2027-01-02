@@ -33,8 +33,8 @@ public class FlyService {
     public boolean handleFlyOther(Player player, Player target) {
 
         if (target.getAllowFlight()) {
-            player.setFlying(false);
-            player.setAllowFlight(false);
+            target.setFlying(false);
+            target.setAllowFlight(false);
 
             languageService.send(player, "command.fly.fly-deactivated-other", "player", target.getName());
             languageService.send(target, "command.fly.fly-deactivated-self");
@@ -42,8 +42,8 @@ public class FlyService {
             return true;
         }
 
-        player.setAllowFlight(true);
-        player.setFlying(true);
+        target.setAllowFlight(true);
+        target.setFlying(true);
 
         languageService.send(player, "command.fly.fly-activated-other", "player", target.getName());
         languageService.send(target, "command.fly.fly-activated-self");

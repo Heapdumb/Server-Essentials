@@ -41,8 +41,8 @@ public class GamemodeService {
         }
 
         target.setGameMode(mode);
-        languageService.send(player, "command.gamemode.change-gm-other", "gamemode", getName(target, mode), "player", target.getName());
-        languageService.send(target, "command.gamemode.change-gm-self", "gamemode", gameMode);
+        languageService.send(player, "command.gamemode.change-gm-other", "gamemode", getName(player, mode), "player", target.getName());
+        languageService.send(target, "command.gamemode.change-gm-self", "gamemode", getName(target, mode));
 
         return true;
     }

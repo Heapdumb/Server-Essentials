@@ -36,7 +36,7 @@ public class MessageService {
         Player target = Bukkit.getPlayer(targetUUID);
 
         if (target == null) {
-            languageService.send(player, "command.target-offline", "player", Bukkit.getOfflinePlayer(targetUUID).getName());
+            languageService.send(player, "command.reply.target-offline", "player", Bukkit.getOfflinePlayer(targetUUID).getName());
             return true;
         }
 

@@ -27,7 +27,7 @@ public class FoodService {
         target.setSaturation(20);
 
         languageService.send(player, "command.food.food-other", "player",target.getName());
-        languageService.send(player, "command.food.food-self");
+        languageService.send(target, "command.food.food-self");
 
         return true;
     }

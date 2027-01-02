@@ -51,6 +51,6 @@ permissions:
   essentials.weather:
     default: op
     description: Allows /weather
-  essentials.messages:
-    default: op
+  essentials.message:
+    default: true
     description: Allows /msg and /r

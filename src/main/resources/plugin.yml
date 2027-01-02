@@ -28,6 +28,12 @@ commands:
     aliases: [gm]
   weather:
     description: Changes the weather
+  message:
+    description: Message a player
+    aliases: [msg, w, tell]
+  reply:
+    description: Reply to the player you got a message from
+    aliases: [r]
 
 permissions:
   essentials.fly:
@@ -45,3 +51,6 @@ permissions:
   essentials.weather:
     default: op
     description: Allows /weather
+  essentials.messages:
+    default: op
+    description: Allows /msg and /r

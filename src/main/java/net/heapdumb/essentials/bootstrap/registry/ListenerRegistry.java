@@ -16,8 +16,10 @@ public class ListenerRegistry {
     }
 
     public void register() {
-        javaPlugin.getServer().getPluginManager().registerEvents(new JoinListener(serverContext.getLanguageService()), javaPlugin);
-        javaPlugin.getServer().getPluginManager().registerEvents(new QuitListener(serverContext.getLanguageService()), javaPlugin);
+        javaPlugin.getServer().getPluginManager().registerEvents(
+                new JoinListener(serverContext.getLanguageService()), javaPlugin);
+        javaPlugin.getServer().getPluginManager().registerEvents(
+                new QuitListener(serverContext.getLanguageService(), serverContext.getMessageService()), javaPlugin);
     }
 
 }

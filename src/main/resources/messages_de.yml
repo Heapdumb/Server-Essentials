@@ -46,3 +46,16 @@ command:
       clear: 'Klar'
       rain: 'Regen'
       thunder: 'Gewitter'
+
+  message:
+    usage: '&7Benutzung: &6/message <Spieler> <Nachricht>'
+    no-msg: '&7Du musst eine Nachricht angeben!'
+
+    msg-sent: '&dDu &8-> &6{player}&7: {message}'
+    msg-received: '&6{player} &8-> &dDu&7: {message}'
+
+  reply:
+    usage: '&7Benutzung: &6/reply <Nachricht>'
+    no-msg: '&7Du musst eine Nachricht angeben!'
+    no-history: '&7Dir hat noch niemand eine Nachricht geschickt!'
+    target-offline: '&7Dieser Spieler ist nicht mehr online!'
